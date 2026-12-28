@@ -1,0 +1,17 @@
+DANI TESSEMA
+Software Engineering Student
+Jimma, Ethiopia | boyd22140@gmail.com
+
+PROFILE
+Software Engineering student at Jimma University with an interest in web development,
+cybersecurity, and building useful digital products.
+
+EDUCATION
+B.Sc. in Software Engineering
+Jimma University — 3rd Year
+
+SKILLS
+HTML, CSS, JavaScript, C++, Java, VS Code, Git, GitHub
+
+INTERESTS
+Web development, software engineering, cybersecurity, and continuous learning.
